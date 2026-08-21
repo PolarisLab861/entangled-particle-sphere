@@ -1,0 +1,38 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  background: #080808;
+  color: #eee9df;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #080808; }
+body { overflow-x: hidden; }
+.demo-page { min-height: 100svh; position: relative; isolation: isolate; display: grid; place-items: center; overflow: hidden; background: radial-gradient(circle at 50% 48%, #161614 0%, #090909 48%, #040404 100%); }
+.demo-page::before { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: radial-gradient(ellipse at center, transparent 48%, rgba(0,0,0,.42) 100%); }
+.entangled-field { position: relative; z-index: 1; width: min(560px, 42vw); height: min(560px, 42vw); min-width: 420px; min-height: 420px; cursor: crosshair; }
+.entangled-field canvas { display: block; width: 100%; height: 100%; }
+.entangled-field::after { content: ""; position: absolute; inset: 6%; z-index: 2; pointer-events: none; opacity: .035; mix-blend-mode: screen; background-image: radial-gradient(rgba(220,218,207,.8) .45px, transparent .7px), radial-gradient(rgba(220,218,207,.45) .35px, transparent .65px); background-position: 0 0, 3px 4px; background-size: 9px 11px, 13px 15px; }
+.masthead, .meta, .demo-copy { position: absolute; z-index: 3; pointer-events: none; }
+.masthead { top: 28px; left: 32px; right: 32px; display: flex; justify-content: space-between; text-transform: uppercase; font-size: 10px; letter-spacing: .18em; color: rgba(238,233,223,.62); }
+.demo-copy { left: clamp(28px, 8vw, 128px); bottom: clamp(54px, 10vh, 110px); max-width: 270px; }
+.eyebrow { margin: 0 0 13px; font-size: 10px; letter-spacing: .28em; color: rgba(238,233,223,.48); }
+h1 { margin: 0; font: 400 clamp(38px, 6vw, 78px)/.92 Georgia, serif; letter-spacing: -.05em; }
+.hint { margin: 18px 0 0; max-width: 230px; font-size: 11px; line-height: 1.65; color: rgba(238,233,223,.54); }
+.meta { bottom: 28px; font-size: 9px; line-height: 1.65; letter-spacing: .16em; color: rgba(238,233,223,.34); }
+.meta-left { left: 32px; }.meta-right { right: 32px; text-align: right; }
+.tune-toggle { position: absolute; z-index: 4; right: 32px; bottom: 82px; border: 1px solid rgba(238,233,223,.2); border-radius: 999px; padding: 8px 12px; color: rgba(238,233,223,.65); background: rgba(7,7,7,.45); font: 9px/1 inherit; letter-spacing: .16em; cursor: pointer; }
+.tune-toggle:hover { color: #eee9df; border-color: rgba(238,233,223,.55); }
+.controls { position: absolute; z-index: 5; right: 32px; bottom: 122px; width: min(250px, calc(100vw - 40px)); padding: 16px; border: 1px solid rgba(238,233,223,.16); border-radius: 12px; background: rgba(10,10,10,.86); backdrop-filter: blur(14px); box-shadow: 0 18px 50px rgba(0,0,0,.35); }
+.controls-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; font-size: 9px; letter-spacing: .16em; color: rgba(238,233,223,.56); }
+.controls-head button { border: 0; padding: 0; color: rgba(238,233,223,.42); background: transparent; font: inherit; letter-spacing: .12em; cursor: pointer; }
+.controls label { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin-top: 14px; color: rgba(238,233,223,.56); font-size: 9px; letter-spacing: .12em; }
+.controls output { color: rgba(238,233,223,.86); font-variant-numeric: tabular-nums; }
+.controls input { grid-column: 1 / -1; width: 100%; accent-color: #d8d0c3; }
+.load-error { position: absolute; z-index: 10; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(360px, calc(100vw - 48px)); padding: 18px 20px; border: 1px solid rgba(238,233,223,.18); border-radius: 10px; background: rgba(10,10,10,.9); color: rgba(238,233,223,.72); font-size: 12px; line-height: 1.7; text-align: center; }
+@media (max-width: 700px) {
+  .entangled-field { width: min(88vw, 520px); height: min(88vw, 520px); min-width: 0; min-height: 0; }
+  .demo-copy { left: 20px; bottom: 50px; }
+  .masthead { top: 20px; left: 20px; right: 20px; }
+  .meta { bottom: 20px; }.meta-left { left: 20px; }.meta-right { right: 20px; }
+}

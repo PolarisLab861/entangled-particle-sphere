@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Entangled — Line Field Component</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="demo-page">
+      <header class="masthead"><span>ENTANGLED / 001</span><span>GENERATIVE STUDY</span></header>
+      <section class="demo-copy">
+        <p class="eyebrow">A LIVING SYSTEM</p>
+        <h1>Entangled</h1>
+      <p class="hint">一个可嵌入网页的尘埃粒子场。移动光标，触碰它的流动。</p>
+      </section>
+      <div class="entangled-field" data-theme="dark" aria-label="可互动线条粒子场"></div>
+      <div class="meta meta-left">DUST FIELD<br />360 PARTICLES</div>
+      <div class="meta meta-right">THREE.JS / GLSL<br />DESKTOP WEB</div>
+      <button class="tune-toggle" id="tune-toggle" type="button" aria-expanded="false">TUNE</button>
+      <aside class="controls" id="controls" hidden>
+        <div class="controls-head"><span>FIELD SETTINGS</span><button id="reset-field" type="button">RESET</button></div>
+        <label>FLOW SPEED <output id="speed-value">0.38</output><input id="speed-control" type="range" min="0.1" max="1.4" step="0.02" value="0.38" /></label>
+        <label>POINTER SWIRL <output id="swirl-value">0.70</output><input id="swirl-control" type="range" min="0" max="1.6" step="0.05" value="0.7" /></label>
+        <label>DUST PERSISTENCE <output id="trail-value">0.56</output><input id="trail-control" type="range" min="0" max="1" step="0.01" value="0.56" /></label>
+      </aside>
+      <div class="load-error" id="load-error" hidden>Three.js 未加载。请检查网络后通过本地 HTTP 服务重新打开。</div>
+    </main>
+    <script type="module" src="./demo.js"></script>
+  </body>
+</html>
