@@ -2,12 +2,20 @@
 
 一个使用 Three.js + GLSL 实现的可嵌入网页尘埃粒子场组件。
 
+## Demo
+
+移动端实机演示（52 秒，含调参面板）：
+
+<a href="docs/demo.mp4"><img width="320" alt="Entangled 移动端演示" src="docs/demo-cover.jpg"></a>
+
+> 点击封面播放，或直接观看 <a href="docs/demo.mp4">视频文件</a>。
+
 ## 运行
 
 需要通过本地 HTTP 服务打开，不能直接双击 `index.html`，因为页面通过 CDN 加载 Three.js ES Module：
 
 ```bash
-cd "/Users/apple/Documents/小玩意儿/entangled-particle-sphere"
+cd entangled-particle-sphere
 python3 -m http.server 4173
 ```
 
@@ -52,3 +60,7 @@ python3 -m http.server 4173
 - `transparent`：是否使用透明 Canvas
 
 当前版本是桌面网页的单团线场视觉复刻，不包含原作的跨链配对、钱包连接或双窗口同步逻辑。
+
+## 更多作品
+
+- [观象 · 见自己的路](https://guanxiangyijing.com.cn) — 以六爻为骨、姓名为引的 AI 解读站点（Next.js + Cloudflare）
